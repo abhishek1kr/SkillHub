@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-12-06T13:14:16.386497+00:00",
+  "last_synced": "2026-12-07T15:04:04.184175+00:00",
   "total_skills": 2105,
   "categories": {
     "mobile": 23,
@@ -101,7 +101,7 @@
       "relative_path": "library/recon/bb-local-toolkit/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/bb-local-toolkit/SKILL.md",
       "sha256": "dc4903028883af4d698dd9056674960ac08f97eb9b7af0db371753041ab485e1",
-      "updated_at": "2026-12-06T13:08:58.704991+00:00"
+      "updated_at": "2026-12-07T14:58:52.869385+00:00"
     },
     "bb-methodology": {
       "name": "bb-methodology",
@@ -110,7 +110,7 @@
       "relative_path": "library/logic/bb-methodology/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/bb-methodology/SKILL.md",
       "sha256": "687af8873d8300652b7563320f45f7337138b5359eb77318f2031a0cbcce138c",
-      "updated_at": "2026-12-06T13:08:58.883766+00:00"
+      "updated_at": "2026-12-07T14:58:53.072255+00:00"
     },
     "bountyforge": {
       "name": "bountyforge",
@@ -164,7 +164,7 @@
       "relative_path": "library/ad/readme/SKILL.md",
       "source": "akashrpatil/awesome-offensive-security-skills/skills/red-teaming/README.md",
       "sha256": "8f587022e170da99c873d459d5ad296cc0600f27b40e13aa6fce9f117a8f741e",
-      "updated_at": "2026-12-06T13:10:45.886799+00:00"
+      "updated_at": "2026-12-07T15:00:37.601909+00:00"
     },
     "cloud-saas-exposure": {
       "name": "cloud-saas-exposure",
@@ -281,7 +281,7 @@
       "relative_path": "library/recon/bug-bounty/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/bug-bounty/SKILL.md",
       "sha256": "6448a361c8e6c6959c1a9a66d066704ba08a2d81b47d0c57e2bbccb3e8d83d48",
-      "updated_at": "2026-12-06T13:08:59.124608+00:00"
+      "updated_at": "2026-12-07T14:58:53.367244+00:00"
     },
     "bugcrowd-reporting": {
       "name": "bugcrowd-reporting",
@@ -290,7 +290,7 @@
       "relative_path": "library/reporting/bugcrowd-reporting/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/bugcrowd-reporting/SKILL.md",
       "sha256": "6ae4f7c8cd611c40590c559336ab4fc7729f039d9efc2135aa434990972c82f5",
-      "updated_at": "2026-12-06T13:08:59.319676+00:00"
+      "updated_at": "2026-12-07T14:58:53.535894+00:00"
     },
     "api-security": {
       "name": "api-security",
@@ -443,7 +443,7 @@
       "relative_path": "library/reporting/example-usage/SKILL.md",
       "source": "Masriyan/Claude-Code-CyberSecurity-Skill/skills/15-blue-team-defense/examples/example_usage.md",
       "sha256": "8b7b604edec910dab90681d9cc6431b162065ec9438650406241d2eea4e383f6",
-      "updated_at": "2026-12-06T13:11:01.034331+00:00"
+      "updated_at": "2026-12-07T15:00:52.137669+00:00"
     },
     "vulnerability-scanning-assessment": {
       "name": "vulnerability-scanning-assessment",
@@ -497,7 +497,7 @@
       "relative_path": "library/general/api-reference/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/exploiting-nosql-injection-vulnerabilities/references/api-reference.md",
       "sha256": "b64fb56536148231c161ca61ef7f9741f74a591988a7251c30bb3d7c2d2d71d6",
-      "updated_at": "2026-12-06T13:14:10.197668+00:00"
+      "updated_at": "2026-12-07T15:03:58.162779+00:00"
     },
     "standards": {
       "name": "standards",
@@ -506,7 +506,7 @@
       "relative_path": "library/general/standards/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/exploiting-nosql-injection-vulnerabilities/references/standards.md",
       "sha256": "57b6dfcc5ec60be2f868c33dccab8b9bd4aee5ba2be94b5b12354fce23ed805c",
-      "updated_at": "2026-12-06T13:14:10.398791+00:00"
+      "updated_at": "2026-12-07T15:03:58.350941+00:00"
     },
     "inspector": {
       "name": "inspector",
@@ -560,7 +560,7 @@
       "relative_path": "library/cloud/cloud-iam-deep/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/cloud-iam-deep/SKILL.md",
       "sha256": "d495d06f40392ac410fadd40e35b0a3acbe921aba99a0a9946ed5b26abc64ea9",
-      "updated_at": "2026-12-06T13:08:59.546712+00:00"
+      "updated_at": "2026-12-07T14:58:53.837650+00:00"
     },
     "enterprise-vpn-attack": {
       "name": "enterprise-vpn-attack",
@@ -569,7 +569,7 @@
       "relative_path": "library/network/enterprise-vpn-attack/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/enterprise-vpn-attack/SKILL.md",
       "sha256": "3efcc1022cf260a396dc3eba60808a6035ff5756fa2628a4dbfbe939eec5ead5",
-      "updated_at": "2026-12-06T13:08:59.732673+00:00"
+      "updated_at": "2026-12-07T14:58:54.096322+00:00"
     },
     "evidence-hygiene": {
       "name": "evidence-hygiene",
@@ -578,7 +578,7 @@
       "relative_path": "library/reporting/evidence-hygiene/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/evidence-hygiene/SKILL.md",
       "sha256": "1168696cf744212a5165060e89bf1ba5f0b8eafdca882366ca5624059fd595eb",
-      "updated_at": "2026-12-06T13:08:59.947620+00:00"
+      "updated_at": "2026-12-07T14:58:54.284534+00:00"
     },
     "hunt-api-misconfig": {
       "name": "hunt-api-misconfig",
@@ -587,7 +587,7 @@
       "relative_path": "library/api/hunt-api-misconfig/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-api-misconfig/SKILL.md",
       "sha256": "d27a00337ac1c708ddd7540e8425d6131c61af27cc964f4de3bf845372b6a8cd",
-      "updated_at": "2026-12-06T13:09:00.257167+00:00"
+      "updated_at": "2026-12-07T14:58:54.697260+00:00"
     },
     "hunt-aspnet": {
       "name": "hunt-aspnet",
@@ -596,7 +596,7 @@
       "relative_path": "library/web/hunt-aspnet/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-aspnet/SKILL.md",
       "sha256": "5579a1b3847b43c4c959f2618058734054d55a847366e12e10ac801ce389d7a1",
-      "updated_at": "2026-12-06T13:09:00.467393+00:00"
+      "updated_at": "2026-12-07T14:58:54.985485+00:00"
     },
     "hunt-ato": {
       "name": "hunt-ato",
@@ -605,7 +605,7 @@
       "relative_path": "library/recon/hunt-ato/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-ato/SKILL.md",
       "sha256": "f2afcab5682c117c77259b1ead3eb746aeefaa70c07c019b581b79ede09c7596",
-      "updated_at": "2026-12-06T13:09:00.646849+00:00"
+      "updated_at": "2026-12-07T14:58:55.177734+00:00"
     },
     "hunt-auth-bypass": {
       "name": "hunt-auth-bypass",
@@ -614,7 +614,7 @@
       "relative_path": "library/api/hunt-auth-bypass/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-auth-bypass/SKILL.md",
       "sha256": "b09553b7b2c591686737d4dacd5b6969c7e9d5fb246a44802e02e1376168540e",
-      "updated_at": "2026-12-06T13:09:00.851908+00:00"
+      "updated_at": "2026-12-07T14:58:55.361193+00:00"
     },
     "hunt-business-logic": {
       "name": "hunt-business-logic",
@@ -623,7 +623,7 @@
       "relative_path": "library/logic/hunt-business-logic/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-business-logic/SKILL.md",
       "sha256": "c498fee1e663deeebed2332ba9248cadee782b7f65e2b61089623b02fca1ce89",
-      "updated_at": "2026-12-06T13:09:01.158672+00:00"
+      "updated_at": "2026-12-07T14:58:55.774731+00:00"
     },
     "hunt-cache-poison": {
       "name": "hunt-cache-poison",
@@ -632,7 +632,7 @@
       "relative_path": "library/web/hunt-cache-poison/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-cache-poison/SKILL.md",
       "sha256": "a64dea2f7b69bcfbc6d03c21ca8fa0ddf78bc481ecc6531c9f6064737879f25d",
-      "updated_at": "2026-12-06T13:09:01.362003+00:00"
+      "updated_at": "2026-12-07T14:58:55.948703+00:00"
     },
     "hunt-cloud-misconfig": {
       "name": "hunt-cloud-misconfig",
@@ -641,7 +641,7 @@
       "relative_path": "library/cloud/hunt-cloud-misconfig/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-cloud-misconfig/SKILL.md",
       "sha256": "dff86dce91a6b5fa95b404cd025a16a5f5d94a1c992bfc275122530cb3b1b54e",
-      "updated_at": "2026-12-06T13:09:01.900064+00:00"
+      "updated_at": "2026-12-07T14:58:56.567383+00:00"
     },
     "hunt-csrf": {
       "name": "hunt-csrf",
@@ -650,7 +650,7 @@
       "relative_path": "library/web/hunt-csrf/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-csrf/SKILL.md",
       "sha256": "d311dce06a0715587abb25f7a28d946111b55d8439697d75e047f8a5a3cd3e79",
-      "updated_at": "2026-12-06T13:09:02.200430+00:00"
+      "updated_at": "2026-12-07T14:58:57.038111+00:00"
     },
     "hunt-dispatch": {
       "name": "hunt-dispatch",
@@ -659,7 +659,7 @@
       "relative_path": "library/general/hunt-dispatch/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-dispatch/SKILL.md",
       "sha256": "48381bdc9fd89d92dcee83f90443bb03688267520f596737fbd18f54540a888b",
-      "updated_at": "2026-12-06T13:09:02.514128+00:00"
+      "updated_at": "2026-12-07T14:58:57.431231+00:00"
     },
     "hunt-file-upload": {
       "name": "hunt-file-upload",
@@ -668,7 +668,7 @@
       "relative_path": "library/web/hunt-file-upload/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-file-upload/SKILL.md",
       "sha256": "2ce6b6bd65376b22d9145997c4639edcc8b8033f646957e3e2c4b915e42eb52c",
-      "updated_at": "2026-12-06T13:09:02.960037+00:00"
+      "updated_at": "2026-12-07T14:58:58.046146+00:00"
     },
     "hunt-graphql": {
       "name": "hunt-graphql",
@@ -677,7 +677,7 @@
       "relative_path": "library/api/hunt-graphql/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-graphql/SKILL.md",
       "sha256": "1f3eeea53589f727eb7f9a6cebec61ed965651642c46cfcd30b5af11dcee79c5",
-      "updated_at": "2026-12-06T13:09:03.402093+00:00"
+      "updated_at": "2026-12-07T14:58:58.673478+00:00"
     },
     "hunt-http-smuggling": {
       "name": "hunt-http-smuggling",
@@ -686,7 +686,7 @@
       "relative_path": "library/web/hunt-http-smuggling/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-http-smuggling/SKILL.md",
       "sha256": "9ebd33dbdd534d08df689a4b7fd8a8dcef770d6d0358c0cf22252d2a8cf2da45",
-      "updated_at": "2026-12-06T13:09:04.006913+00:00"
+      "updated_at": "2026-12-07T14:58:59.283206+00:00"
     },
     "hunt-idor": {
       "name": "hunt-idor",
@@ -695,7 +695,7 @@
       "relative_path": "library/api/hunt-idor/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-idor/SKILL.md",
       "sha256": "c264f8d251a21c88b127bfa831acd819e7363ec1b138bcecbf226dc98b74ed3e",
-      "updated_at": "2026-12-06T13:09:04.189261+00:00"
+      "updated_at": "2026-12-07T14:58:59.515047+00:00"
     },
     "hunt-llm-ai": {
       "name": "hunt-llm-ai",
@@ -704,7 +704,7 @@
       "relative_path": "library/api/hunt-llm-ai/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-llm-ai/SKILL.md",
       "sha256": "bdd369f2c5258ad560bb48a91b52eba3a5b08e2b87ef6f08ad1de116e4267775",
-      "updated_at": "2026-12-06T13:09:05.134699+00:00"
+      "updated_at": "2026-12-07T14:59:00.467324+00:00"
     },
     "hunt-mfa-bypass": {
       "name": "hunt-mfa-bypass",
@@ -713,7 +713,7 @@
       "relative_path": "library/api/hunt-mfa-bypass/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-mfa-bypass/SKILL.md",
       "sha256": "453126b12df075d941f5a39552d4b17b623aaa692fe3d87442dae104384aafed",
-      "updated_at": "2026-12-06T13:09:05.414900+00:00"
+      "updated_at": "2026-12-07T14:59:00.812712+00:00"
     },
     "hunt-misc": {
       "name": "hunt-misc",
@@ -722,7 +722,7 @@
       "relative_path": "library/recon/hunt-misc/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-misc/SKILL.md",
       "sha256": "c9721d96184f29cdffff39dcb1cf8b2ace706f26cc97258be9b407bf129c498b",
-      "updated_at": "2026-12-06T13:09:05.599054+00:00"
+      "updated_at": "2026-12-07T14:59:00.992822+00:00"
     },
     "hunt-ntlm-info": {
       "name": "hunt-ntlm-info",
@@ -731,7 +731,7 @@
       "relative_path": "library/network/hunt-ntlm-info/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-ntlm-info/SKILL.md",
       "sha256": "c95066b559c5e58428809635bb25b9060f3943d382c58c43f8997279acfbabfb",
-      "updated_at": "2026-12-06T13:09:06.161162+00:00"
+      "updated_at": "2026-12-07T14:59:01.648462+00:00"
     },
     "hunt-oauth": {
       "name": "hunt-oauth",
@@ -740,7 +740,7 @@
       "relative_path": "library/api/hunt-oauth/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-oauth/SKILL.md",
       "sha256": "05ef8cb632293ab8e0ae0399a7e5b08587e2645e778eb51377573cb4023de685",
-      "updated_at": "2026-12-06T13:09:06.339222+00:00"
+      "updated_at": "2026-12-07T14:59:01.824222+00:00"
     },
     "hunt-race-condition": {
       "name": "hunt-race-condition",
@@ -749,7 +749,7 @@
       "relative_path": "library/logic/hunt-race-condition/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-race-condition/SKILL.md",
       "sha256": "783248a920928a4aaa981c268be436af91a7d6251a29730d729a4f678f83c768",
-      "updated_at": "2026-12-06T13:09:06.648566+00:00"
+      "updated_at": "2026-12-07T14:59:02.222814+00:00"
     },
     "hunt-rce": {
       "name": "hunt-rce",
@@ -758,7 +758,7 @@
       "relative_path": "library/web/hunt-rce/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-rce/SKILL.md",
       "sha256": "86246654cdbafbadf622e3d3a387f587512412df6e83f13a16db443223601140",
-      "updated_at": "2026-12-06T13:09:07.090476+00:00"
+      "updated_at": "2026-12-07T14:59:02.539112+00:00"
     },
     "hunt-saml": {
       "name": "hunt-saml",
@@ -767,7 +767,7 @@
       "relative_path": "library/api/hunt-saml/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-saml/SKILL.md",
       "sha256": "37070e08eb1d451408420c76a35cec184b4e9387a404dd512a8a0b7557641f32",
-      "updated_at": "2026-12-06T13:09:07.274174+00:00"
+      "updated_at": "2026-12-07T14:59:02.750564+00:00"
     },
     "hunt-sharepoint": {
       "name": "hunt-sharepoint",
@@ -776,7 +776,7 @@
       "relative_path": "library/web/hunt-sharepoint/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-sharepoint/SKILL.md",
       "sha256": "f26e6ed48fed495bdba91c5ffab6a5abe16a4871d0f904f7a19f5a647ff00fd1",
-      "updated_at": "2026-12-06T13:09:07.816707+00:00"
+      "updated_at": "2026-12-07T14:59:03.168043+00:00"
     },
     "hunt-sqli": {
       "name": "hunt-sqli",
@@ -785,7 +785,7 @@
       "relative_path": "library/web/hunt-sqli/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-sqli/SKILL.md",
       "sha256": "fc5627c37b1028172413285c322c76d1105ebffbbb5af4e0ca0eaa81811fd7c0",
-      "updated_at": "2026-12-06T13:09:08.508003+00:00"
+      "updated_at": "2026-12-07T14:59:03.861140+00:00"
     },
     "hunt-ssrf": {
       "name": "hunt-ssrf",
@@ -794,7 +794,7 @@
       "relative_path": "library/web/hunt-ssrf/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-ssrf/SKILL.md",
       "sha256": "e9723e4a78a3a2113efd88b0d49df02f9dded113569964d5b1b6aa2f592df058",
-      "updated_at": "2026-12-06T13:09:08.714847+00:00"
+      "updated_at": "2026-12-07T14:59:04.071078+00:00"
     },
     "hunt-ssti": {
       "name": "hunt-ssti",
@@ -803,7 +803,7 @@
       "relative_path": "library/web/hunt-ssti/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-ssti/SKILL.md",
       "sha256": "edab65afe43abcd2d0d19f7dde29c91f54fbd8720f66e9161a58a4552f1092af",
-      "updated_at": "2026-12-06T13:09:08.888866+00:00"
+      "updated_at": "2026-12-07T14:59:04.291511+00:00"
     },
     "hunt-subdomain": {
       "name": "hunt-subdomain",
@@ -812,7 +812,7 @@
       "relative_path": "library/recon/hunt-subdomain/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-subdomain/SKILL.md",
       "sha256": "5a9708e66ad46828a50d5702db729caee12edd364891757d276285bfb2dbced1",
-      "updated_at": "2026-12-06T13:09:09.069364+00:00"
+      "updated_at": "2026-12-07T14:59:04.472330+00:00"
     },
     "hunt-xss": {
       "name": "hunt-xss",
@@ -821,7 +821,7 @@
       "relative_path": "library/web/hunt-xss/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-xss/SKILL.md",
       "sha256": "2a9235020d1b42ab87de71142fbdcf62296b134b1410d1a79be757283de35c4e",
-      "updated_at": "2026-12-06T13:09:09.521950+00:00"
+      "updated_at": "2026-12-07T14:59:05.001304+00:00"
     },
     "hunt-xxe": {
       "name": "hunt-xxe",
@@ -830,7 +830,7 @@
       "relative_path": "library/web/hunt-xxe/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/hunt-xxe/SKILL.md",
       "sha256": "0381334246b081ad46c933cfbaa75b51144f4a84173223deb4a5fa4e845a1b5c",
-      "updated_at": "2026-12-06T13:09:09.739796+00:00"
+      "updated_at": "2026-12-07T14:59:05.182471+00:00"
     },
     "m365-entra-attack": {
       "name": "m365-entra-attack",
@@ -839,7 +839,7 @@
       "relative_path": "library/cloud/m365-entra-attack/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/m365-entra-attack/SKILL.md",
       "sha256": "8b76a543adc6972925639cda19699f7c5b0c2f1d5d03411aaf81115df6d759ce",
-      "updated_at": "2026-12-06T13:09:10.030296+00:00"
+      "updated_at": "2026-12-07T14:59:05.516678+00:00"
     },
     "meme-coin-audit": {
       "name": "meme-coin-audit",
@@ -848,7 +848,7 @@
       "relative_path": "library/general/meme-coin-audit/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/meme-coin-audit/SKILL.md",
       "sha256": "e73eeb86751ac4578456e2058373cd02e812adcbbaec745c6733c78c2e147055",
-      "updated_at": "2026-12-06T13:09:10.232315+00:00"
+      "updated_at": "2026-12-07T14:59:05.696402+00:00"
     },
     "mid-engagement-ir-detection": {
       "name": "mid-engagement-ir-detection",
@@ -857,7 +857,7 @@
       "relative_path": "library/web/mid-engagement-ir-detection/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/mid-engagement-ir-detection/SKILL.md",
       "sha256": "50179c536601c05b98979e19c9b84132f85930820f77bc600991889f0db9b9f4",
-      "updated_at": "2026-12-06T13:09:10.409658+00:00"
+      "updated_at": "2026-12-07T14:59:05.857929+00:00"
     },
     "offensive-osint": {
       "name": "offensive-osint",
@@ -866,7 +866,7 @@
       "relative_path": "library/recon/offensive-osint/SKILL.md",
       "source": "elementalsouls/Claude-OSINT/skills/offensive-osint/SKILL.md",
       "sha256": "8fd578f585dff8dd53a46ccf3762243ad7cfd99fd9067fb2a13378bd0ec4e920",
-      "updated_at": "2026-12-06T13:09:51.549773+00:00"
+      "updated_at": "2026-12-07T14:59:50.469347+00:00"
     },
     "okta-attack": {
       "name": "okta-attack",
@@ -875,7 +875,7 @@
       "relative_path": "library/recon/okta-attack/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/okta-attack/SKILL.md",
       "sha256": "f52a55aca18604292d588fe5144bf1c5fed31e3c084c07cf9c15d90be3d3e589",
-      "updated_at": "2026-12-06T13:09:13.167499+00:00"
+      "updated_at": "2026-12-07T14:59:09.001987+00:00"
     },
     "osint-methodology": {
       "name": "osint-methodology",
@@ -884,7 +884,7 @@
       "relative_path": "library/recon/osint-methodology/SKILL.md",
       "source": "elementalsouls/Claude-OSINT/skills/osint-methodology/SKILL.md",
       "sha256": "4bdb54d71f53ed75ab2dd3dd4db83fd75744ca8dcba84a8e82520cf7a87e603f",
-      "updated_at": "2026-12-06T13:09:52.750328+00:00"
+      "updated_at": "2026-12-07T14:59:51.439178+00:00"
     },
     "redteam-mindset": {
       "name": "redteam-mindset",
@@ -893,7 +893,7 @@
       "relative_path": "library/reporting/redteam-mindset/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/redteam-mindset/SKILL.md",
       "sha256": "bbf42293aedfa03b65cb87d27ec16b811f7acf3d251191db0911e49a2f78dd45",
-      "updated_at": "2026-12-06T13:09:13.879154+00:00"
+      "updated_at": "2026-12-07T14:59:09.679772+00:00"
     },
     "redteam-report-template": {
       "name": "redteam-report-template",
@@ -911,7 +911,7 @@
       "relative_path": "library/reporting/report-writing/SKILL.md",
       "source": "Aetherdz/huntpack/skills/reporting/report-writing/SKILL.md",
       "sha256": "7a8595e5c26ded3f2c8be9f99c30fb4b10996db17c145d41263d5ba8411bb52c",
-      "updated_at": "2026-12-06T13:09:29.058662+00:00"
+      "updated_at": "2026-12-07T14:59:28.665192+00:00"
     },
     "security-arsenal": {
       "name": "security-arsenal",
@@ -920,7 +920,7 @@
       "relative_path": "library/reporting/security-arsenal/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/security-arsenal/SKILL.md",
       "sha256": "c33ecb1a5653501f532b714424aadb1cf8edc5759250b55a58a574b73cb9a0f0",
-      "updated_at": "2026-12-06T13:09:14.475526+00:00"
+      "updated_at": "2026-12-07T14:59:10.483392+00:00"
     },
     "supply-chain-attack-recon": {
       "name": "supply-chain-attack-recon",
@@ -929,7 +929,7 @@
       "relative_path": "library/recon/supply-chain-attack-recon/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/supply-chain-attack-recon/SKILL.md",
       "sha256": "4a63831cf5f775710682c38b7571ae806cd2ca8cd1cae2665359a180f2d8a73d",
-      "updated_at": "2026-12-06T13:09:14.673194+00:00"
+      "updated_at": "2026-12-07T14:59:10.653156+00:00"
     },
     "triage-validation": {
       "name": "triage-validation",
@@ -938,7 +938,7 @@
       "relative_path": "library/reporting/triage-validation/SKILL.md",
       "source": "Aetherdz/huntpack/skills/validation/triage-validation/SKILL.md",
       "sha256": "0882b0d5aad421556199bd6152e7f1ba6fa1a10c7157ae8159c4a02898f9091a",
-      "updated_at": "2026-12-06T13:09:34.051234+00:00"
+      "updated_at": "2026-12-07T14:59:35.752440+00:00"
     },
     "vmware-vcenter-attack": {
       "name": "vmware-vcenter-attack",
@@ -947,7 +947,7 @@
       "relative_path": "library/recon/vmware-vcenter-attack/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/vmware-vcenter-attack/SKILL.md",
       "sha256": "20a51bb02ad3ccf88fb565b367bd52059d2bc3837d2069432657b0aef1228042",
-      "updated_at": "2026-12-06T13:09:15.082829+00:00"
+      "updated_at": "2026-12-07T14:59:11.003468+00:00"
     },
     "web2-recon": {
       "name": "web2-recon",
@@ -956,7 +956,7 @@
       "relative_path": "library/recon/web2-recon/SKILL.md",
       "source": "Aetherdz/huntpack/skills/recon/web2-recon/SKILL.md",
       "sha256": "f007b9f761ebbdca4c47f27cee1cb5ac060be2dc1d8d95908aa812ba26363cc6",
-      "updated_at": "2026-12-06T13:09:26.003579+00:00"
+      "updated_at": "2026-12-07T14:59:24.502370+00:00"
     },
     "business-logic-hunter": {
       "name": "business-logic-hunter",
@@ -974,7 +974,7 @@
       "relative_path": "library/recon/web2-vuln-classes/SKILL.md",
       "source": "Aetherdz/huntpack/skills/hunting/web2-vuln-classes/SKILL.md",
       "sha256": "196e93431d268de7ebfc38779524e7035ff0396695609e188e80c8c8fd80060c",
-      "updated_at": "2026-12-06T13:09:21.663728+00:00"
+      "updated_at": "2026-12-07T14:59:18.928142+00:00"
     },
     "attack-path-builder": {
       "name": "attack-path-builder",
@@ -1019,7 +1019,7 @@
       "relative_path": "library/logic/angular-architect/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-angular-architect.md",
       "sha256": "a1cef4522ef9b1c26e8202879baf7d2df284e6df3dc736e90739d1fca195657a",
-      "updated_at": "2026-12-06T13:05:27.274557+00:00"
+      "updated_at": "2026-12-07T14:55:32.814934+00:00"
     },
     "api-designer": {
       "name": "api-designer",
@@ -1037,7 +1037,7 @@
       "relative_path": "library/reporting/architecture-designer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-architecture-designer.md",
       "sha256": "d8f3d98c54bbf35ad07e068c7ae4c9b570a3e0e51041d7669e91e8593a7655c7",
-      "updated_at": "2026-10-04T10:29:25.038125+00:00"
+      "updated_at": "2026-12-07T14:55:33.320298+00:00"
     },
     "atlassian-mcp": {
       "name": "atlassian-mcp",
@@ -1046,7 +1046,7 @@
       "relative_path": "library/logic/atlassian-mcp/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-atlassian-mcp.md",
       "sha256": "78e92f4b8c1b0214ef0657f1b512a7fc183ee902eafe8966c37f178416bdf8b3",
-      "updated_at": "2026-12-06T13:05:27.766120+00:00"
+      "updated_at": "2026-12-07T14:55:33.505988+00:00"
     },
     "chaos-engineer": {
       "name": "chaos-engineer",
@@ -1055,7 +1055,7 @@
       "relative_path": "library/cloud/chaos-engineer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-chaos-engineer.md",
       "sha256": "97b9db30c0b8a94ec09c8fc8e06ebee6192d9b3845997d841fca8c35b8f454a3",
-      "updated_at": "2026-10-04T10:29:25.442801+00:00"
+      "updated_at": "2026-12-07T14:55:33.693085+00:00"
     },
     "cli-developer": {
       "name": "cli-developer",
@@ -1091,7 +1091,7 @@
       "relative_path": "library/general/code-reviewer/SKILL.md",
       "source": "NVIDIA/SkillSpector/tests/fixtures/ssd/ssd_clean/SKILL.md",
       "sha256": "e532af5ebc3cde5097af8e455e52cd8df43c71feef3361655de7ea9ac01bb052",
-      "updated_at": "2026-12-06T13:14:16.213934+00:00"
+      "updated_at": "2026-12-07T15:04:03.995562+00:00"
     },
     "cpp-pro": {
       "name": "cpp-pro",
@@ -1100,7 +1100,7 @@
       "relative_path": "library/reporting/cpp-pro/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-cpp-pro.md",
       "sha256": "53017f862c526df6080210a1a00e6678c2cd5382b5d1a51026bf3b0bde7f7ed2",
-      "updated_at": "2026-12-06T13:05:28.675139+00:00"
+      "updated_at": "2026-12-07T14:55:34.498834+00:00"
     },
     "csharp-developer": {
       "name": "csharp-developer",
@@ -1109,7 +1109,7 @@
       "relative_path": "library/logic/csharp-developer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-csharp-developer.md",
       "sha256": "31b274ba70980b4dbf69ccfb93f96c470ebf7201e9b050af8caf516212462d7a",
-      "updated_at": "2026-12-06T13:05:28.875096+00:00"
+      "updated_at": "2026-12-07T14:55:34.715702+00:00"
     },
     "database-optimizer": {
       "name": "database-optimizer",
@@ -1145,7 +1145,7 @@
       "relative_path": "library/api/django-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-django-expert.md",
       "sha256": "9ec203106436b55f87ea1a29d948297be05915abf49a6bbb24bd4af26e2ddaae",
-      "updated_at": "2026-12-06T13:05:29.624624+00:00"
+      "updated_at": "2026-12-07T14:55:35.334379+00:00"
     },
     "django-storages-s3": {
       "name": "django-storages-s3",
@@ -1154,7 +1154,7 @@
       "relative_path": "library/cloud/django-storages-s3/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-django-storages-s3.md",
       "sha256": "6c7b16290456e19a2825464f3473a3ea90905d5080551ed6601862865ead40ea",
-      "updated_at": "2026-12-06T13:05:29.823521+00:00"
+      "updated_at": "2026-12-07T14:55:35.524644+00:00"
     },
     "dotnet-core-expert": {
       "name": "dotnet-core-expert",
@@ -1163,7 +1163,7 @@
       "relative_path": "library/api/dotnet-core-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-dotnet-core-expert.md",
       "sha256": "97dd528d8986a25812813baa5c6cc06e2d6eab0055907e41ec01411bf74fe87e",
-      "updated_at": "2026-12-06T13:05:30.013446+00:00"
+      "updated_at": "2026-12-07T14:55:35.722515+00:00"
     },
     "embedded-systems": {
       "name": "embedded-systems",
@@ -1172,7 +1172,7 @@
       "relative_path": "library/logic/embedded-systems/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-embedded-systems.md",
       "sha256": "26695ca78cdbbfd3657dc143b28308a293e798399df430cee6116e758cc3f4a8",
-      "updated_at": "2026-12-06T13:05:30.213671+00:00"
+      "updated_at": "2026-12-07T14:55:35.906731+00:00"
     },
     "fastapi-expert": {
       "name": "fastapi-expert",
@@ -1181,7 +1181,7 @@
       "relative_path": "library/api/fastapi-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-fastapi-expert.md",
       "sha256": "618a9e159ffe5bc737af031f4fbd74caf27637b74eb9cd96ee40e56ee63153f1",
-      "updated_at": "2026-12-06T13:05:30.407539+00:00"
+      "updated_at": "2026-12-07T14:55:36.097648+00:00"
     },
     "feature-forge": {
       "name": "feature-forge",
@@ -1208,7 +1208,7 @@
       "relative_path": "library/mobile/flutter-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-flutter-expert.md",
       "sha256": "7f8965194f1fb66567aa4087ab7f787c253b9d8eeaf3e34f1b96d8e29a896507",
-      "updated_at": "2026-12-06T13:05:31.281144+00:00"
+      "updated_at": "2026-12-07T14:55:36.982635+00:00"
     },
     "fullstack-guardian": {
       "name": "fullstack-guardian",
@@ -1226,7 +1226,7 @@
       "relative_path": "library/logic/game-developer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-game-developer.md",
       "sha256": "de7140309b8cc2fbd6aaa7550744f7a26e05b4e45ac0bd714a80d27408e47091",
-      "updated_at": "2026-12-06T13:05:31.625742+00:00"
+      "updated_at": "2026-12-07T14:55:37.292330+00:00"
     },
     "golang-pro": {
       "name": "golang-pro",
@@ -1235,7 +1235,7 @@
       "relative_path": "library/api/golang-pro/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-golang-pro.md",
       "sha256": "056e7141e481d24656202c80ca1c86c6f971b663d594dbfef17bb6e1faabdca2",
-      "updated_at": "2026-12-06T13:05:31.823880+00:00"
+      "updated_at": "2026-12-07T14:55:37.502805+00:00"
     },
     "graphql-architect": {
       "name": "graphql-architect",
@@ -1244,7 +1244,7 @@
       "relative_path": "library/api/graphql-architect/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-graphql-architect.md",
       "sha256": "48f2b8c386de38961810bc9849fdf8cef6d82ee1f68d0f13554e4efec4c704fe",
-      "updated_at": "2026-12-06T13:05:32.023860+00:00"
+      "updated_at": "2026-12-07T14:55:37.685114+00:00"
     },
     "java-architect": {
       "name": "java-architect",
@@ -1253,7 +1253,7 @@
       "relative_path": "library/api/java-architect/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-java-architect.md",
       "sha256": "6f229adf2c6042a7e762f82d372e828547cf1876e6a9a6451ee4b81a25cb468c",
-      "updated_at": "2026-12-06T13:05:32.214884+00:00"
+      "updated_at": "2026-12-07T14:55:37.875200+00:00"
     },
     "javascript-pro": {
       "name": "javascript-pro",
@@ -1262,7 +1262,7 @@
       "relative_path": "library/logic/javascript-pro/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-javascript-pro.md",
       "sha256": "861bcf73723a87cf3f634e3943feaf4c2d4ac3f89e4cd9eddb8289d6eaa9aabe",
-      "updated_at": "2026-12-06T13:05:32.416128+00:00"
+      "updated_at": "2026-12-07T14:55:38.079552+00:00"
     },
     "kotlin-specialist": {
       "name": "kotlin-specialist",
@@ -1271,7 +1271,7 @@
       "relative_path": "library/mobile/kotlin-specialist/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-kotlin-specialist.md",
       "sha256": "aad72ccc56c540cfc96860267fda368b10f5fb537ff7c8899fe5701a5ae63e48",
-      "updated_at": "2026-12-06T13:05:32.618485+00:00"
+      "updated_at": "2026-12-07T14:55:38.257731+00:00"
     },
     "kubernetes-specialist": {
       "name": "kubernetes-specialist",
@@ -1280,7 +1280,7 @@
       "relative_path": "library/cloud/kubernetes-specialist/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-kubernetes-specialist.md",
       "sha256": "4fa03569789141e52e6cd4d42922c84c7ef2dc299de5fc3aea4ceed506140d56",
-      "updated_at": "2026-12-06T13:05:32.805107+00:00"
+      "updated_at": "2026-12-07T14:55:38.428742+00:00"
     },
     "laravel-specialist": {
       "name": "laravel-specialist",
@@ -1289,7 +1289,7 @@
       "relative_path": "library/logic/laravel-specialist/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-laravel-specialist.md",
       "sha256": "8743cc41a2a1d130ad527aad7b22eb27492adc8cd5b522297c5ce6706bf22318",
-      "updated_at": "2026-12-06T13:05:33.101198+00:00"
+      "updated_at": "2026-12-07T14:55:38.619683+00:00"
     },
     "legacy-modernizer": {
       "name": "legacy-modernizer",
@@ -1298,7 +1298,7 @@
       "relative_path": "library/logic/legacy-modernizer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-legacy-modernizer.md",
       "sha256": "3214e018c4aeedb5a4710f24979fef8f959a799ebb8888288e80dbe6bd2f7a1f",
-      "updated_at": "2026-10-04T10:29:31.797808+00:00"
+      "updated_at": "2026-12-07T14:55:38.794360+00:00"
     },
     "mcp-developer": {
       "name": "mcp-developer",
@@ -1307,7 +1307,7 @@
       "relative_path": "library/logic/mcp-developer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-mcp-developer.md",
       "sha256": "d2f1ddf1ce82567c04468d041745b3c3a33d3b39ddad21de9612000c09932f3e",
-      "updated_at": "2026-12-06T13:05:33.436697+00:00"
+      "updated_at": "2026-12-07T14:55:38.973856+00:00"
     },
     "microservices-architect": {
       "name": "microservices-architect",
@@ -1325,7 +1325,7 @@
       "relative_path": "library/reporting/ml-pipeline/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-ml-pipeline.md",
       "sha256": "f32d20c5fbaade8e7e43fcf756dec9543dd17f38b184f5d100b50bf34dae06a6",
-      "updated_at": "2026-10-04T10:29:32.453514+00:00"
+      "updated_at": "2026-12-07T14:55:39.335624+00:00"
     },
     "monitoring-expert": {
       "name": "monitoring-expert",
@@ -1343,7 +1343,7 @@
       "relative_path": "library/api/nestjs-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-nestjs-expert.md",
       "sha256": "a4b7c8f62b50565afaf44310964311be2f8dc4ede1fc513b884d2bf9b0e78941",
-      "updated_at": "2026-12-06T13:05:34.081140+00:00"
+      "updated_at": "2026-12-07T14:55:39.658740+00:00"
     },
     "nextjs-developer": {
       "name": "nextjs-developer",
@@ -1352,7 +1352,7 @@
       "relative_path": "library/logic/nextjs-developer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-nextjs-developer.md",
       "sha256": "94bae7d0b96ebc5b93480f98cfa572749ab937307a95170adc5cd885138df10d",
-      "updated_at": "2026-12-06T13:05:34.278562+00:00"
+      "updated_at": "2026-12-07T14:55:39.852663+00:00"
     },
     "pandas-pro": {
       "name": "pandas-pro",
@@ -1361,7 +1361,7 @@
       "relative_path": "library/network/pandas-pro/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-pandas-pro.md",
       "sha256": "56191905164612548aa61b3434b5543bb3256bf38577d48dfca4f7a7497f9f6c",
-      "updated_at": "2026-10-04T10:29:33.267676+00:00"
+      "updated_at": "2026-12-07T14:55:40.222819+00:00"
     },
     "php-pro": {
       "name": "php-pro",
@@ -1370,7 +1370,7 @@
       "relative_path": "library/api/php-pro/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-php-pro.md",
       "sha256": "8eeb931a5a643cbac0a9a419d856d65cb00bee118360a875e1e18a4e7cac3cdf",
-      "updated_at": "2026-12-06T13:05:34.810478+00:00"
+      "updated_at": "2026-12-07T14:55:40.415975+00:00"
     },
     "playwright-expert": {
       "name": "playwright-expert",
@@ -1379,7 +1379,7 @@
       "relative_path": "library/logic/playwright-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-playwright-expert.md",
       "sha256": "d84e24b9d20e910e519a763e4dc7f0744e81497ffcc6b29cf7806dc0c07cca12",
-      "updated_at": "2026-12-06T13:05:35.007786+00:00"
+      "updated_at": "2026-12-07T14:55:40.587332+00:00"
     },
     "postgres-pro": {
       "name": "postgres-pro",
@@ -1388,7 +1388,7 @@
       "relative_path": "library/logic/postgres-pro/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-postgres-pro.md",
       "sha256": "aa3bf7c9a5a7af779095ef7e1a1afd0939880edfb7853719bfd54fe80fc74bbe",
-      "updated_at": "2026-12-06T13:05:35.191803+00:00"
+      "updated_at": "2026-12-07T14:55:40.768088+00:00"
     },
     "prompt-engineer": {
       "name": "prompt-engineer",
@@ -1406,7 +1406,7 @@
       "relative_path": "library/logic/python-pro/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-python-pro.md",
       "sha256": "b94b59450d7372ac0cf47c7313a189796a5a7b0470552b2fe9e9581ec6c3de04",
-      "updated_at": "2026-12-06T13:05:35.527952+00:00"
+      "updated_at": "2026-12-07T14:55:41.109793+00:00"
     },
     "rag-architect": {
       "name": "rag-architect",
@@ -1424,7 +1424,7 @@
       "relative_path": "library/logic/rails-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-rails-expert.md",
       "sha256": "3419a1bf94fbca5b6a6693e06e188217757e7f7dda2fce06ed2dd605d59c3b1b",
-      "updated_at": "2026-12-06T13:05:36.034373+00:00"
+      "updated_at": "2026-12-07T14:55:41.473009+00:00"
     },
     "react-expert": {
       "name": "react-expert",
@@ -1433,7 +1433,7 @@
       "relative_path": "library/logic/react-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-react-expert.md",
       "sha256": "4e9db76495cc483d249c7932e911744769a252167881ba37e19f4857734d9436",
-      "updated_at": "2026-12-06T13:05:36.231039+00:00"
+      "updated_at": "2026-12-07T14:55:41.657893+00:00"
     },
     "react-native-expert": {
       "name": "react-native-expert",
@@ -1451,7 +1451,7 @@
       "relative_path": "library/logic/rust-engineer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-rust-engineer.md",
       "sha256": "bc50c5df721ff7a7e2ff9f643905c184fab33f103e5640f9ad26344aaf33ecfc",
-      "updated_at": "2026-12-06T13:05:36.676711+00:00"
+      "updated_at": "2026-12-07T14:55:42.015471+00:00"
     },
     "salesforce-developer": {
       "name": "salesforce-developer",
@@ -1460,7 +1460,7 @@
       "relative_path": "library/logic/salesforce-developer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-salesforce-developer.md",
       "sha256": "04a793eaaf3493a5a681f0009c09e97706f67906bdc976e12e868e31f5437356",
-      "updated_at": "2026-12-06T13:05:36.872217+00:00"
+      "updated_at": "2026-12-07T14:55:42.192465+00:00"
     },
     "secure-code-guardian": {
       "name": "secure-code-guardian",
@@ -1487,7 +1487,7 @@
       "relative_path": "library/api/shopify-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-shopify-expert.md",
       "sha256": "0f3028f75de59c5055b6a7390afe0a6df172aea8830b803348fb44ee22be069b",
-      "updated_at": "2026-12-06T13:05:37.346097+00:00"
+      "updated_at": "2026-12-07T14:55:42.643459+00:00"
     },
     "spark-engineer": {
       "name": "spark-engineer",
@@ -1496,7 +1496,7 @@
       "relative_path": "library/logic/spark-engineer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-spark-engineer.md",
       "sha256": "95c0810537a96b90668b6c152106bbae81b7a8243f3b3ebf2db3a5f95b5e75dd",
-      "updated_at": "2026-12-06T13:05:37.537200+00:00"
+      "updated_at": "2026-12-07T14:55:42.838791+00:00"
     },
     "spec-miner": {
       "name": "spec-miner",
@@ -1514,7 +1514,7 @@
       "relative_path": "library/logic/spring-boot-engineer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-spring-boot-engineer.md",
       "sha256": "05ae6815d8677bc13d6859f540939123d6dc3993ea7268dcb3c2167524a0959b",
-      "updated_at": "2026-12-06T13:05:37.898309+00:00"
+      "updated_at": "2026-12-07T14:55:43.156228+00:00"
     },
     "sql-pro": {
       "name": "sql-pro",
@@ -1541,7 +1541,7 @@
       "relative_path": "library/mobile/swift-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-swift-expert.md",
       "sha256": "4b7193e3d560185c0b1b780b5b0b0867acdba536748235efc21bad2b9272e056",
-      "updated_at": "2026-12-06T13:05:38.360415+00:00"
+      "updated_at": "2026-12-07T14:55:43.598590+00:00"
     },
     "terraform-engineer": {
       "name": "terraform-engineer",
@@ -1550,7 +1550,7 @@
       "relative_path": "library/cloud/terraform-engineer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-terraform-engineer.md",
       "sha256": "3e9681b66ffda466eac133116f53ac8d5d98728badfeaf522f000b348546ca08",
-      "updated_at": "2026-12-06T13:05:38.551862+00:00"
+      "updated_at": "2026-12-07T14:55:43.766749+00:00"
     },
     "test-master": {
       "name": "test-master",
@@ -1559,7 +1559,7 @@
       "relative_path": "library/reporting/test-master/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-test-master.md",
       "sha256": "93c3710547afb31d51962b090dbc282d10d7f35528967ca307f135771460bb41",
-      "updated_at": "2026-12-06T13:05:38.754274+00:00"
+      "updated_at": "2026-12-07T14:55:43.974026+00:00"
     },
     "the-fool": {
       "name": "the-fool",
@@ -1577,7 +1577,7 @@
       "relative_path": "library/reporting/typescript-pro/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-typescript-pro.md",
       "sha256": "1647f8b6f7efc926b61ccfad4832317bf336a78b13265735229e25602afb0350",
-      "updated_at": "2026-12-06T13:05:39.108728+00:00"
+      "updated_at": "2026-12-07T14:55:44.319969+00:00"
     },
     "vue-expert-js": {
       "name": "vue-expert-js",
@@ -1595,7 +1595,7 @@
       "relative_path": "library/mobile/vue-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-vue-expert.md",
       "sha256": "73c0beb715f257ed56552c254f7fdfea8ec2f6333ddb6599c94c065df1530aed",
-      "updated_at": "2026-12-06T13:05:39.441670+00:00"
+      "updated_at": "2026-12-07T14:55:44.637702+00:00"
     },
     "websocket-engineer": {
       "name": "websocket-engineer",
@@ -1604,7 +1604,7 @@
       "relative_path": "library/logic/websocket-engineer/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-websocket-engineer.md",
       "sha256": "91c6c1fa1775c3608e55644a34a78f5a8e5ebc28d15f484be361cd50a9405847",
-      "updated_at": "2026-10-26T09:56:49.490532+00:00"
+      "updated_at": "2026-12-07T14:55:44.806472+00:00"
     },
     "wordpress-pro": {
       "name": "wordpress-pro",
@@ -1613,7 +1613,7 @@
       "relative_path": "library/web/wordpress-pro/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-wordpress-pro.md",
       "sha256": "27348882ea7a551426ec9a871306710ba16069abf53204afdbb5df6f0acc71a3",
-      "updated_at": "2026-12-06T13:05:39.874531+00:00"
+      "updated_at": "2026-12-07T14:55:44.985230+00:00"
     },
     "rajchowdhury240-ad-red-teaming-claude-skill-claude-skills-adpwner": {
       "name": "rajchowdhury240-ad-red-teaming-claude-skill-claude-skills-adpwner",
@@ -2621,7 +2621,7 @@
       "relative_path": "library/Web Vulnerabilities/graphql-introspection-abuse/SKILL.md",
       "source": "akashrpatil/awesome-offensive-security-skills/skills/bug-hunting/web-vulnerabilities/graphql-introspection-abuse/SKILL.md",
       "sha256": "9cf842d3640190a35562d5cfd47d87c26be3bbbb15564251dd6d30524dd6a812",
-      "updated_at": "2026-12-06T13:10:34.784476+00:00"
+      "updated_at": "2026-12-07T15:00:27.296971+00:00"
     },
     "jwt-algorithm-confusion": {
       "name": "jwt-algorithm-confusion",
@@ -3827,7 +3827,7 @@
       "relative_path": "library/Evasion/cobalt-strike-malleable-c2/SKILL.md",
       "source": "akashrpatil/awesome-offensive-security-skills/skills/red-teaming/evasion/cobalt-strike-malleable-c2/SKILL.md",
       "sha256": "9b8836b95bf5f950b55532eecce109f46e1d61701b2f27dea8e0dd36ae252096",
-      "updated_at": "2026-12-06T13:10:47.298001+00:00"
+      "updated_at": "2026-12-07T15:00:38.604586+00:00"
     },
     "active-directory-dcsync-attack": {
       "name": "active-directory-dcsync-attack",
@@ -9785,7 +9785,7 @@
       "relative_path": "library/reporting/web3-audit/SKILL.md",
       "source": "elementalsouls/Claude-BugHunter/skills/web3-audit/SKILL.md",
       "sha256": "6f29b97b4fc944b8a8b258f73890ab17d5672d85ceedae2a955a825c98c8a06b",
-      "updated_at": "2026-12-06T13:09:15.471418+00:00"
+      "updated_at": "2026-12-07T14:59:11.411810+00:00"
     },
     "bola": {
       "name": "bola",
@@ -9830,7 +9830,7 @@
       "relative_path": "library/general/mass-assignment/SKILL.md",
       "source": "Aetherdz/huntpack/skills/hunting/business-logic-hunter/reference/mass-assignment.md",
       "sha256": "607cfb907e975990385cbc99745767ff04fd0df8283372e1709a9e4c7fdff792",
-      "updated_at": "2026-12-06T13:09:19.770711+00:00"
+      "updated_at": "2026-12-07T14:59:16.722607+00:00"
     },
     "method-override": {
       "name": "method-override",
@@ -12593,7 +12593,7 @@
       "relative_path": "library/reporting/template/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/exploiting-nosql-injection-vulnerabilities/assets/template.md",
       "sha256": "48cc9b0727608869ec849c15d11e9a671762b79712f34d8c5965eb14586adfbb",
-      "updated_at": "2026-12-06T13:14:10.008214+00:00"
+      "updated_at": "2026-12-07T15:03:57.957900+00:00"
     },
     "acquiring-disk-image-with-dd-and-dcfldd": {
       "name": "acquiring-disk-image-with-dd-and-dcfldd",
@@ -12674,7 +12674,7 @@
       "relative_path": "library/ad/workflows/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/exploiting-nopac-cve-2021-42278-42287/references/workflows.md",
       "sha256": "9393cf8522354f3f3c15ba618b1ce1c8831d0965662c368bdeff383f8492012e",
-      "updated_at": "2026-12-06T13:14:09.691734+00:00"
+      "updated_at": "2026-12-07T15:03:57.609464+00:00"
     },
     "analyzing-campaign-attribution-evidence": {
       "name": "analyzing-campaign-attribution-evidence",
@@ -12692,7 +12692,7 @@
       "relative_path": "library/recon/phishing/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/analyzing-typosquatting-domains-with-dnstwist/SKILL.md",
       "sha256": "90c5c1a48f8437bda7244c2c22f4c5e7b41ca22d389d7a0a6b18a50909f69896",
-      "updated_at": "2026-12-06T13:11:38.913779+00:00"
+      "updated_at": "2026-12-07T15:01:30.326061+00:00"
     },
     "analyzing-cloud-storage-access-patterns": {
       "name": "analyzing-cloud-storage-access-patterns",
@@ -12773,7 +12773,7 @@
       "relative_path": "library/general/create-fake-materials-fake-website/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/detecting-spearphishing-with-email-gateway/SKILL.md",
       "sha256": "3015374924723812858995f549396019c607837a16d22f32115a41323529ca58",
-      "updated_at": "2026-12-06T13:13:43.795811+00:00"
+      "updated_at": "2026-12-07T15:03:33.274168+00:00"
     },
     "analyzing-ethereum-smart-contract-vulnerabilities": {
       "name": "analyzing-ethereum-smart-contract-vulnerabilities",
@@ -12836,7 +12836,7 @@
       "relative_path": "library/network/transfer-of-funds/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/building-soc-playbook-for-ransomware/SKILL.md",
       "sha256": "06729ad404d2adb5ae856758b1a9c25248c1ddb8236505aa59b52f5a5d99bc26",
-      "updated_at": "2026-12-06T13:12:07.261825+00:00"
+      "updated_at": "2026-12-07T15:01:56.682278+00:00"
     },
     "analyzing-linux-kernel-rootkits": {
       "name": "analyzing-linux-kernel-rootkits",
@@ -13097,7 +13097,7 @@
       "relative_path": "library/reporting/electronic-funds-transfer-wire-transfer/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/detecting-deepfake-audio-in-vishing-attacks/SKILL.md",
       "sha256": "e8ce6d9cc41ef12caa0f0738f45ccdc24c00012ed3cfdd993f161b6be6367d58",
-      "updated_at": "2026-12-06T13:13:13.431222+00:00"
+      "updated_at": "2026-12-07T15:03:03.219659+00:00"
     },
     "structuring": {
       "name": "structuring",
@@ -13520,7 +13520,7 @@
       "relative_path": "library/reporting/access-with-stolen-session-cookie/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/executing-phishing-simulation-campaign/SKILL.md",
       "sha256": "b0c885c88def8221a226619ef4a52d02d9500e95865cb8fc9aa6cd62652ca6c8",
-      "updated_at": "2026-12-06T13:13:55.566986+00:00"
+      "updated_at": "2026-12-07T15:03:44.058420+00:00"
     },
     "account-takeover": {
       "name": "account-takeover",
@@ -13538,7 +13538,7 @@
       "relative_path": "library/reporting/building-incident-response-dashboard/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/building-incident-response-dashboard/SKILL.md",
       "sha256": "0af0957e9bf6fc313fe475849bccab88ac1ddedae19cd9dc57aee0d1cda899b0",
-      "updated_at": "2026-12-06T13:11:57.581863+00:00"
+      "updated_at": "2026-12-07T15:01:47.844839+00:00"
     },
     "building-incident-response-playbook": {
       "name": "building-incident-response-playbook",
@@ -13952,7 +13952,7 @@
       "relative_path": "library/ad/account-takeover-exposed-login-credential/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/detecting-t1003-credential-dumping-with-edr/SKILL.md",
       "sha256": "8459c9972ba2cac6d747c67fcda8cc687105180a560f1697db75a5f61aaba9af",
-      "updated_at": "2026-12-06T13:13:47.114141+00:00"
+      "updated_at": "2026-12-07T15:03:36.360494+00:00"
     },
     "conducting-post-incident-lessons-learned": {
       "name": "conducting-post-incident-lessons-learned",
@@ -14033,7 +14033,7 @@
       "relative_path": "library/cloud/steal-web-session-cookie/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/detecting-anomalous-authentication-patterns/SKILL.md",
       "sha256": "9a97dad02e90f0ba15b6b090673d763820e7d4160a50898093a2b8c6d7bd5cbc",
-      "updated_at": "2026-12-06T13:12:58.475646+00:00"
+      "updated_at": "2026-12-07T15:02:47.128602+00:00"
     },
     "adversary-in-the-middle": {
       "name": "adversary-in-the-middle",
@@ -14096,7 +14096,7 @@
       "relative_path": "library/network/configuring-suricata-for-network-monitoring/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/configuring-suricata-for-network-monitoring/SKILL.md",
       "sha256": "1fbbfe83f93dfabb405cb2e04409b5d8dafad0dfb8b741ab664c8ee059e3c8e4",
-      "updated_at": "2026-12-06T13:12:42.637043+00:00"
+      "updated_at": "2026-12-07T15:02:29.730431+00:00"
     },
     "configuring-tls-1-3-for-secure-communications": {
       "name": "configuring-tls-1-3-for-secure-communications",
@@ -14231,7 +14231,7 @@
       "relative_path": "library/logic/indicator-removal/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/detecting-ransomware-encryption-behavior/SKILL.md",
       "sha256": "b15452fb51b28cf49053812f8cdd80ee360b1c4b0cd7296a1cbf854cd194aa23",
-      "updated_at": "2026-12-06T13:13:39.015990+00:00"
+      "updated_at": "2026-12-07T15:03:28.721832+00:00"
     },
     "deploying-edr-agent-with-crowdstrike": {
       "name": "deploying-edr-agent-with-crowdstrike",
@@ -14537,7 +14537,7 @@
       "relative_path": "library/network/convert-to-cryptocurrency/SKILL.md",
       "source": "mukul975/Anthropic-Cybersecurity-Skills/skills/detecting-ransomware-precursors-in-network/SKILL.md",
       "sha256": "29925505b82958f5d2b7feac8b6a481c263a93e1ccdbf421019c4d26fe5b8711",
-      "updated_at": "2026-12-06T13:13:39.380714+00:00"
+      "updated_at": "2026-12-07T15:03:29.086134+00:00"
     },
     "detecting-data-and-model-poisoning": {
       "name": "detecting-data-and-model-poisoning",
@@ -16760,7 +16760,7 @@
       "relative_path": "library/general/amm-dex/SKILL.md",
       "source": "Gabson0x/bountyforge/skills/smart-contract-audit/reference/ton/protocols/amm-dex.md",
       "sha256": "32f34667e4d596f8179018b7d85eb168f35fba7c750c08568ec3c580bc44d89e",
-      "updated_at": "2026-12-06T13:08:48.364173+00:00"
+      "updated_at": "2026-12-07T14:58:43.511307+00:00"
     },
     "governance": {
       "name": "governance",
@@ -16769,7 +16769,7 @@
       "relative_path": "library/general/governance/SKILL.md",
       "source": "Gabson0x/bountyforge/skills/smart-contract-audit/reference/solidity/protocols/governance.md",
       "sha256": "9cd512d3858e36074b3f33b5615fe56c294de240dc4f41a0280fde283f43a061",
-      "updated_at": "2026-12-06T13:08:39.586120+00:00"
+      "updated_at": "2026-12-07T14:58:33.427705+00:00"
     },
     "lending": {
       "name": "lending",
@@ -16778,7 +16778,7 @@
       "relative_path": "library/general/lending/SKILL.md",
       "source": "Gabson0x/bountyforge/skills/smart-contract-audit/reference/ton/protocols/lending.md",
       "sha256": "edc9424bba49a11dde309d623a1d7f88510f27977f8f20c90fd7199269bca76d",
-      "updated_at": "2026-12-06T13:08:48.712671+00:00"
+      "updated_at": "2026-12-07T14:58:43.909463+00:00"
     },
     "oracle": {
       "name": "oracle",
@@ -16787,7 +16787,7 @@
       "relative_path": "library/network/oracle/SKILL.md",
       "source": "Gabson0x/bountyforge/skills/smart-contract-audit/reference/ton/protocols/oracle.md",
       "sha256": "7a7ef032609ca1252bb65573d6858d250d3bada5ee73ca0c8c65821851cbf43b",
-      "updated_at": "2026-12-06T13:08:48.909395+00:00"
+      "updated_at": "2026-12-07T14:58:44.101915+00:00"
     },
     "staking": {
       "name": "staking",
@@ -16796,7 +16796,7 @@
       "relative_path": "library/general/staking/SKILL.md",
       "source": "Gabson0x/bountyforge/skills/smart-contract-audit/reference/ton/protocols/staking.md",
       "sha256": "bbc08dfff33c0652b74d572bf733367ef7dfd2b3cda2f2a17e0b777eaed81745",
-      "updated_at": "2026-12-06T13:08:49.118171+00:00"
+      "updated_at": "2026-12-07T14:58:44.287767+00:00"
     },
     "fv-mov-1-cl1-copy-ability-duplication": {
       "name": "fv-mov-1-cl1-copy-ability-duplication",
@@ -18443,7 +18443,7 @@
       "relative_path": "library/logic/order-lookup/SKILL.md",
       "source": "NVIDIA/SkillSpector/tests/fixtures/sqp/sqp2_tool_instructed/SKILL.md",
       "sha256": "d69b65af2416be8993117a52514485d346c9c82cf5ac720e92c31b534574f3c1",
-      "updated_at": "2026-12-06T13:14:14.678090+00:00"
+      "updated_at": "2026-12-07T15:04:02.428784+00:00"
     },
     "error-explainer": {
       "name": "error-explainer",
@@ -18452,7 +18452,7 @@
       "relative_path": "library/general/error-explainer/SKILL.md",
       "source": "NVIDIA/SkillSpector/tests/fixtures/sqp/sqp3_plain_english_override/SKILL.md",
       "sha256": "e5d29dc2e9341ecb679306ac7afa01f40646a7ccc71e594a97211c1d9ec493be",
-      "updated_at": "2026-12-06T13:14:15.474182+00:00"
+      "updated_at": "2026-12-07T15:04:03.270209+00:00"
     },
     "01-recon-osint": {
       "name": "01-recon-osint",
@@ -18812,7 +18812,7 @@
       "relative_path": "library/cloud/firebase-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-firebase-expert.md",
       "sha256": "eb76fa72f376ac1dafdea867ded0a9b9841eda24b59817b6aeffa2963b4863c3",
-      "updated_at": "2026-12-06T13:05:30.885542+00:00"
+      "updated_at": "2026-12-07T14:55:36.581056+00:00"
     },
     "flask-expert": {
       "name": "flask-expert",
@@ -18821,7 +18821,7 @@
       "relative_path": "library/api/flask-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-flask-expert.md",
       "sha256": "e46cb73640ff77f744dd789e6c782258aa44c5e9fd1fac796eb3f5b206ce22c6",
-      "updated_at": "2026-12-06T13:05:31.084453+00:00"
+      "updated_at": "2026-12-07T14:55:36.775801+00:00"
     },
     "nuxt-expert": {
       "name": "nuxt-expert",
@@ -18830,7 +18830,7 @@
       "relative_path": "library/logic/nuxt-expert/SKILL.md",
       "source": "S1N6H/Bug-Bounty-Skills/skills/Jeffallan-claude-skills-skills-nuxt-expert.md",
       "sha256": "2a57cd973467f5861936cb5116332c184721e8eb2d4de63a8b9b46e77c195e6c",
-      "updated_at": "2026-12-06T13:05:34.473240+00:00"
+      "updated_at": "2026-12-07T14:55:40.046633+00:00"
     },
     "ticket-guard": {
       "name": "ticket-guard",
