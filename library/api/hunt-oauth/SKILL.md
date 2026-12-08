@@ -1,6 +1,6 @@
 ---
 name: hunt-oauth
-description: Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting oauth on any target.
+description: Hunting skill for oauth vulnerabilities. Built from 22 cited public bug bounty reports. Use when hunting oauth on any target.
 category: api
 ---
 
